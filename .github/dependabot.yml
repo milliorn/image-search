@@ -26,7 +26,7 @@ updates:
       jest:
         patterns:
           - "jest"
-          - "jest-environment-jsdom"
+          - "@jest/environment-jsdom-abstract"
           - "@types/jest"
       testing-library:
         patterns:

@@ -218,7 +218,7 @@ Or deploy to [Vercel](https://vercel.com). The project is pre-configured for zer
 
 ## Testing
 
-The project uses Jest 30 with `jest-environment-jsdom` and React Testing Library. Tests are split into three tiers:
+The project uses Jest 30 with jsdom (through `@jest/environment-jsdom-abstract`) and React Testing Library. Tests are split into three tiers:
 
 | Tier            | Location                 | What it covers                                                                                 |
 | --------------- | ------------------------ | ---------------------------------------------------------------------------------------------- |
