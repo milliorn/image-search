@@ -50,6 +50,7 @@ tests:
           - "**/*.test.*"
           - "**/*.spec.*"
           - coverage/**
+          - jest-environment.*
           - jest.config.*
           - jest.setup.*
 
