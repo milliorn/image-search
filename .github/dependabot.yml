@@ -28,6 +28,8 @@ updates:
           - "jest"
           - "@jest/environment-jsdom-abstract"
           - "@types/jest"
+          - "jsdom"
+          - "@types/jsdom"
       testing-library:
         patterns:
           - "@testing-library/*"
